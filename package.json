@@ -1,0 +1,36 @@
+{
+	"name": "mediabunny-browser-bench",
+	"version": "0.1.0",
+	"description": "Browser benchmark suite for Mediabunny smartphone-style downsampling to standardized 720p MP4 output.",
+	"private": true,
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview",
+		"check": "tsc --noEmit",
+		"test": "vitest --run"
+	},
+	"keywords": [
+		"mediabunny",
+		"benchmark",
+		"browser",
+		"transcode",
+		"smartphone",
+		"github-pages"
+	],
+	"author": "Oliver Chen",
+	"license": "MIT",
+	"type": "module",
+	"dependencies": {
+		"@mediabunny/aac-encoder": "^1.40.1",
+		"mediabunny": "^1.40.1"
+	},
+	"devDependencies": {
+		"@types/dom-mediacapture-transform": "^0.1.11",
+		"@types/dom-webcodecs": "^0.1.18",
+		"@types/node": "^25.5.2",
+		"typescript": "^6.0.2",
+		"vite": "^8.0.3",
+		"vitest": "^4.1.2"
+	}
+}
